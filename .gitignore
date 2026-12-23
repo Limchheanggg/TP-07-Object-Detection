@@ -16,3 +16,6 @@ venv/
 # Model weights
 *.pt
 *.onnx
+
+# YOLO prediction outputs
+runs/
